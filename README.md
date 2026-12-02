@@ -1,4 +1,4 @@
-<h1 align="left">Hi, I'm Jie Chen 👋</h1>
+<h1 align="left">Hi, I'm Jie Chen 🦋</h1>
 
 <p align="left">
   <b>Thesis Researcher @ AIRLab</b> | MSc Computer Science &amp; Engineering @ Politecnico di Milano<br/>
@@ -75,16 +75,6 @@ A CNN–LSTM–Transformer built from scratch for time-series pain classificatio
 
 ---
 
-## 🎓 Education
-
-| Degree / Program | Institution | Years |
-| :-- | :-- | :-- | :-- |
-| **MSc** Computer Science & Engineering | Politecnico di Milano | 2024 – 2027 *(exp.)* |
-| **AI Exchange** (MSc level) | Institute of Science Tokyo | 2025 |
-| **BSc** Engineering of Computing Systems | Politecnico di Milano | 2021 – 2024 | 
-
----
-
-## 🌍 Languages
+## 📖 Languages
 
 **Chinese** (native) | **Italian** (near-native) | **English** (proficient) | **French** & **Japanese** (beginner)
