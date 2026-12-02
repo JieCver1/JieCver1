@@ -77,11 +77,11 @@ A CNN–LSTM–Transformer built from scratch for time-series pain classificatio
 
 ## 🎓 Education
 
-| Degree / Program | Institution | Years | Highlights |
+| Degree / Program | Institution | Years |
 | :-- | :-- | :-- | :-- |
-| **MSc** Computer Science & Engineering | Politecnico di Milano | 2024 – 2027 *(exp.)* | GPA 28/30 \| Thesis at AIRLab |
-| **AI Exchange** (MSc level) | Institute of Science Tokyo | 2025 | Selected from 200+ applicants \| 93.6/100 |
-| **BSc** Engineering of Computing Systems | Politecnico di Milano | 2021 – 2024 | 108/110 \| *Migliore Matricola* (top first-year student) \| GIRLS@POLIMI |
+| **MSc** Computer Science & Engineering | Politecnico di Milano | 2024 – 2027 *(exp.)* |
+| **AI Exchange** (MSc level) | Institute of Science Tokyo | 2025 |
+| **BSc** Engineering of Computing Systems | Politecnico di Milano | 2021 – 2024 | 
 
 ---
 
