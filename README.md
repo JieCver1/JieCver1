@@ -1,4 +1,4 @@
-<h1 align="left">Hi, I'm Jie Chen 🦋</h1>
+<h1 align="left">Hi, I'm Jie 🦋</h1>
 
 <p align="left">
   <b>Thesis Researcher @ AIRLab</b> | MSc Computer Science &amp; Engineering @ Politecnico di Milano<br/>
